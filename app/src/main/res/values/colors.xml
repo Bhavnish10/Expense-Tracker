@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern gradient color scheme -->
+    <color name="primary">#2F4289</color>
+    <color name="primary_dark">#1A2B5C</color>
+    <color name="primary_light">#B5C6FF</color>
+    <color name="accent">#2F4289</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    
+    <!-- Custom colors for our app -->
+    <color name="background">#ADB9E3</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#454851</color>
+    <color name="text_primary">#454851</color>
+    <color name="text_secondary">#F4EFFA</color>
+    <color name="text_tertiary">#454851</color>
+    <color name="expense_positive">#2F4289</color>
+    <color name="expense_negative">#2F4289</color>
+    <color name="fab_background">#4343DB</color>
+    <color name="fab_text">#FFFFFF</color>
+    <color name="toolbar_background">#2F4289</color>
+    <color name="toolbar_text">#FFFFFF</color>
+    
+    <!-- Additional accent colors for visual elements -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#FF5252</color>
+    <color name="info">#2196F3</color>
+</resources>
